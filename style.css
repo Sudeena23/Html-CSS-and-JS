@@ -1,0 +1,14 @@
+/* External css */
+p{
+    color:red;
+}
+h1{
+    color: yellow;
+}
+.btn class{
+    background-color: green;
+    color: white;
+}
+.para {
+    color: green;
+}
