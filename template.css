@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.nav-items{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 40px;
+    font-size:20px ;
+}
+.nav-items :hover{
+    color: brown;
+    cursor: pointer;
+}
+nav {
+    display: flex;
+    gap: 70px;
+}
+.header{
+    font-size: 20px;
+    padding: 30px 70px;
+}
+.textarea{
+   padding:80px ;
+   font-size: 30px;
+}
+.button{
+background-color: brown;
+color : white;
+border:none;
+display: flex;
+align-items: center;
+height: 30px;
+width: 60px;
+gap:50px;
+
+}
+.button:hover{
+    background-color: black;
+}

@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    height: 10vh;
+}
+
+.nav-items div{
+    transition: all 2s ease-in-out;
+    cursor: pointer;
+}
+.nav-items div:hover{
+    background-color: black;
+    color: white;
+
+}
+.nav-items{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    
+}
+nav p{
+    font-size: 30px;
+}
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    padding: 20px 80px;
+    height: 90vh;
+}
+
+.hero .textarea{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+.form{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.form button{
+    background-color: orange;
+    color: white;
+    border-radius: 25px;
+    height: 40px;
+    width: 90px;
+    border: none;
+}
+
+.textarea h2{
+    color: aqua;
+    font-size: 20px;
+}
+.textarea p{
+    font-size: 32px;
+}
+.img img {
+    width: 300px;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.textarea button{
+    background-color: orange;
+    color: white;
+     margin: 0%;
+    border-radius: 25px;
+    height: 45px;
+    width: 110px;
+    border: none;
+}
